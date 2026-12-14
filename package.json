@@ -2,9 +2,9 @@
   "name": "integration-testing-playground",
   "version": "0.0.1",
   "scripts": {
-    "start": "node init && npm run dev --open",
-    "dev": "node init && svelte-kit dev",
-    "build": "node init && svelte-kit build",
+    "start": "npm run dev --open",
+    "dev": "svelte-kit dev",
+    "build": "svelte-kit build",
     "package": "svelte-kit package",
     "preview": "svelte-kit preview",
     "check": "svelte-check --tsconfig ./tsconfig.json",
